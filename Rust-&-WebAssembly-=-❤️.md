@@ -12,3 +12,4 @@
 
 ## Keep an eye on
 - https://github.com/rustwasm/gloo
+- https://github.com/swc-project/swc
